@@ -1,9 +1,9 @@
 Welcome to the home_surveillance wiki!
 
 
-Home_surveillance
+Home_surveillance, forked from Brandon Joffe work for his thesis. Great work from him!!! look it up. 
 
-(looking to help?)
+
 
 
 ## Folder structure:
@@ -66,6 +66,14 @@ used to store images after they are uploaded through the UI, before they get pro
 
 
 
+Retrain database:
+
+"""Trainng the classifier begins by aligning any images in the 
+training-images directory and putting them into the aligned images
+directory. Each of the aligned face images are passed through the 
+neural net and the resultant embeddings along with their
+labels (names of the people) are used to train the classifier
+which is saved to a pickle file as a character stream"""
 
 
 
