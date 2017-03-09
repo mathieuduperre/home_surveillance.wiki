@@ -66,7 +66,7 @@ used to store images after they are uploaded through the UI, before they get pro
 
 
 
-Retrain database:
+## Retrain database:
 
 """Trainng the classifier begins by aligning any images in the 
 training-images directory and putting them into the aligned images
