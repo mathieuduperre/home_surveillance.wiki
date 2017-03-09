@@ -77,6 +77,7 @@ which is saved to a pickle file as a character stream"""
 
 
 
+picture format for training can be jpg or png
 
 
 
